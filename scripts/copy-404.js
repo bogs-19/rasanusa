@@ -1,5 +1,5 @@
-const fs = require("node:fs");
+import { copyFileSync } from "node:fs";
 
-fs.copyFileSync("dist/index.html", "dist/404.html");
+copyFileSync("dist/index.html", "dist/404.html");
 
 console.log("404.html berhasil dibuat!");
