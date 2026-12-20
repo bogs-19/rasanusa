@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+    /* Main Colors */
+    --red: #e8291c;
+    --yellow: #f5c518;
+    --blue: #2b4faa;
+
+    /* Neutral Colors */
+    --black: #000000;
+    --dark: #242424;
+    --white: #ffffff;
+    --off-white: #f2eeea;
+    --gray: #f0f0f0;
+
+    /* Typography */
+    --font-heading: "Space Grotesk", sans-serif;
+    --font-body: "DM Sans", sans-serif;
+
+    /* Borders */
+    --border: 2px solid var(--black);
+    --radius: 14px;
+    --radius-lg: 24px;
+
+    /* Bauhaus Shadow */
+    --shadow-hard: 5px 5px 0 var(--black);
+
+    /* Neumorphism Shadow */
+    --shadow-soft:
+        7px 7px 16px rgba(0, 0, 0, 0.09),
+        -7px -7px 16px rgba(255, 255, 255, 0.85);
+}
